@@ -1,0 +1,371 @@
+
+.photo-hero {
+  padding: 90px 24px;
+  text-align: center;
+  background: #111;
+  color: #fff;
+}
+
+.photo-hero h1 {
+  font-size: clamp(2.5rem, 6vw, 5rem);
+  line-height: 1.1;
+  margin: 20px 0;
+}
+
+.photo-hero h1 span {
+  color: #d5ad60;
+}
+
+.photo-hero > p:not(.eyebrow) {
+  max-width: 650px;
+  margin: 0 auto 28px;
+  line-height: 1.8;
+  color: #ddd;
+}
+
+.photo-gallery-section {
+  max-width: 1250px;
+  margin: 0 auto;
+  padding: 70px 24px;
+}
+
+.gallery-heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.gallery-heading h2,
+.photo-booking-cta h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin: 12px 0;
+}
+
+.gallery-filters {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 32px;
+}
+
+.gallery-filter {
+  padding: 10px 16px;
+  border: 1px solid #c6a15b;
+  border-radius: 24px;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+.gallery-filter:hover,
+.gallery-filter.active {
+  background: #c6a15b;
+  color: #111;
+}
+
+
+/* Luxury masonry-style photography gallery */
+.photo-grid {
+  columns: 3 280px;
+  column-gap: 22px;
+  padding: 10px 0 50px;
+  width: 100%;
+}
+
+.photo-card {
+  display: inline-block;
+  width: 100%;
+  margin: 0 0 22px;
+  break-inside: avoid;
+  overflow: hidden;
+  background: #111;
+  border: 1px solid rgba(212, 175, 55, 0.25);
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, border-color 0.3s ease,
+              box-shadow 0.3s ease;
+}
+
+.photo-card:hover {
+  transform: translateY(-4px);
+  border-color: #d4af37;
+  box-shadow: 0 12px 30px rgba(212, 175, 55, 0.13);
+}
+
+.photo-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: cover;
+  cursor: zoom-in;
+}
+
+.photo-card figcaption {
+  padding: 14px 16px;
+  color: #d4af37;
+  font-size: 0.95rem;
+  letter-spacing: 0.3px;
+  text-align: left;
+}
+
+.gallery-note {
+  text-align: center;
+  margin-top: 30px;
+  color: #888;
+}
+
+.photo-booking-cta {
+  padding: 70px 24px;
+  text-align: center;
+  background: #111;
+  color: white;
+}
+
+.photo-booking-cta p:not(.eyebrow) {
+  max-width: 600px;
+  margin: 16px auto 26px;
+  line-height: 1.8;
+  color: #ddd;
+}
+
+@media (max-width: 800px) {
+  .photo-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 520px) {
+  .photo-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .photo-hero {
+    padding: 65px 20px;
+  }
+
+  .photo-gallery-section {
+    padding: 48px 16px;
+  }
+}
+
+/* Click-to-enlarge photo gallery */
+.photo-card img {
+  cursor: zoom-in;
+}
+
+.photo-card img:focus-visible {
+  outline: 3px solid #d4af37;
+  outline-offset: 4px;
+}
+
+.photo-lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(0, 0, 0, 0.94);
+  color: #fff;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 70px;
+}
+
+.photo-lightbox.active {
+  display: flex;
+}
+
+.photo-lightbox figure {
+  margin: 0;
+  text-align: center;
+  max-width: 100%;
+}
+
+.photo-lightbox figure img {
+  display: block;
+  max-width: min(80vw, 1100px);
+  max-height: 78vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  margin: 0 auto;
+}
+
+.photo-lightbox figcaption {
+  color: #d4af37;
+  margin-top: 14px;
+  font-size: 1rem;
+}
+
+.photo-lightbox button {
+  position: absolute;
+  border: 1px solid #d4af37;
+  background: #111;
+  color: #d4af37;
+  border-radius: 50%;
+  width: 46px;
+  height: 46px;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+.photo-lightbox button:hover {
+  background: #d4af37;
+  color: #111;
+}
+
+.lightbox-close {
+  top: 20px;
+  right: 22px;
+}
+
+.lightbox-prev {
+  left: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.lightbox-next {
+  right: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+@media (max-width: 600px) {
+  .photo-lightbox {
+    padding: 60px 48px;
+  }
+
+  .photo-lightbox figure img {
+    max-width: 100%;
+    max-height: 70vh;
+  }
+
+  .photo-lightbox button {
+    width: 40px;
+    height: 40px;
+  }
+
+  .lightbox-prev {
+    left: 4px;
+  }
+
+  .lightbox-next {
+    right: 4px;
+  }
+}
+
+
+/* Responsive masonry gallery */
+@media (max-width: 900px) {
+  .photo-grid {
+    columns: 2 240px;
+    column-gap: 16px;
+  }
+
+  .photo-card {
+    margin-bottom: 16px;
+  }
+}
+
+@media (max-width: 520px) {
+  .photo-grid {
+    columns: 2;
+    column-gap: 10px;
+  }
+
+  .photo-card {
+    margin-bottom: 10px;
+    border-radius: 5px;
+  }
+
+  .photo-card figcaption {
+    padding: 10px;
+    font-size: 0.82rem;
+  }
+}
+
+
+/* Premium photography booking section */
+.photo-booking-cta {
+  margin: 50px auto;
+  padding: 55px 25px;
+  max-width: 1000px;
+  text-align: center;
+  background: linear-gradient(145deg, #151515, #050505);
+  border: 1px solid rgba(212, 175, 55, 0.45);
+  border-radius: 12px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+.photo-booking-cta .eyebrow {
+  color: #d4af37;
+  letter-spacing: 3px;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.photo-booking-cta h2 {
+  max-width: 720px;
+  margin: 18px auto;
+  color: #fff;
+  font-size: clamp(1.8rem, 4vw, 3rem);
+  line-height: 1.2;
+}
+
+.photo-booking-cta > p:not(.eyebrow):not(.booking-note) {
+  max-width: 650px;
+  margin: 0 auto 25px;
+  color: #ccc;
+  line-height: 1.8;
+}
+
+.booking-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.booking-actions .button {
+  display: inline-block;
+  padding: 14px 25px;
+  text-decoration: none;
+  font-weight: 700;
+  border-radius: 5px;
+}
+
+.booking-email {
+  color: #d4af37;
+  text-decoration: none;
+  border-bottom: 1px solid #d4af37;
+  padding: 8px 2px;
+}
+
+.booking-email:hover {
+  color: #fff;
+  border-color: #fff;
+}
+
+.booking-note {
+  margin-top: 24px;
+  color: #999;
+  font-size: 0.85rem;
+}
+
+@media (max-width: 520px) {
+  .photo-booking-cta {
+    margin: 30px 0;
+    padding: 38px 18px;
+  }
+
+  .booking-actions {
+    flex-direction: column;
+  }
+
+  .booking-actions .button {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}

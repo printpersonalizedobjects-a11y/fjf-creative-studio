@@ -1,0 +1,247 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Shop custom apparel, canvas prints, photo prints, and business printing at FJF Creative Studio.">
+  <title>Custom Print Shop | FJF Creative Studio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="store.css">
+  <script src="store.js" defer></script>
+</head>
+<body>
+  <div class="announcement">NEW ORLEANS, LOUISIANA · CUSTOM PRINTING · MADE FOR YOU</div>
+
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">FJF</span>
+      <span class="brand-name">CREATIVE <span>STUDIO</span></span>
+    </a>
+    <nav class="main-nav store-nav">
+      <a href="index.html">Home</a>
+      <a href="#catalog">Shop</a>
+      <a href="index.html#contact">Contact</a>
+      <a href="#cart" class="nav-cta">Cart (<span id="cartCount">0</span>)</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="store-hero">
+      <p class="eyebrow">THE FJF PRINT SHOP</p>
+      <h1>Your vision.<br><span>Made tangible.</span></h1>
+      <p>Choose your product, customize your order, and tell us how to bring your design to life.</p>
+      <a class="button button-gold" href="#catalog">Explore Products ↓</a>
+    </section>
+
+    <section class="store-layout" id="catalog">
+      <div class="catalog">
+        <div class="catalog-heading">
+          <div>
+            <p class="eyebrow">MADE PERSONAL</p>
+            <h2>Shop our products</h2>
+          </div>
+          <p class="catalog-note">Prices shown are starting prices in USD.</p>
+        </div>
+
+        <div class="store-grid">
+          <!-- T-shirt -->
+            <article class="shop-card" data-product="shirt" data-name="Custom DTF T-shirt" data-price="15">
+            <div class="shop-image image-shirt"><span>BESTSELLER</span></div>
+            <div class="shop-info">
+              <h3>Custom DTF T-shirt</h3>
+              <p class="shop-description">Personalized apparel featuring your artwork or logo.</p>
+              <p class="price">From $15.00</p>
+
+              <label>Shirt size
+                <select class="option-size">
+                  <option value="S">Small</option>
+                  <option value="M" selected>Medium</option>
+                  <option value="L">Large</option>
+                  <option value="XL">XL</option>
+                  <option value="2XL">2XL (+$2)</option>
+                  <option value="3XL">3XL (+$3)</option>
+                </select>
+              </label>
+              <label>Shirt color
+                <select class="option-color">
+                  <option>Black</option>
+                  <option>White</option>
+                  <option>Navy</option>
+                  <option>Gray</option>
+                </select>
+              </label>
+              <label>Print placement
+                <select class="option-placement">
+                  <option value="Front">Front</option>
+                  <option value="Back">Back</option>
+                  <option value="Front and back">Front and back (+$6)</option>
+                </select>
+              </label>
+              <label>Artwork file
+                <input class="artwork" type="file" accept=".png,.jpg,.jpeg,.pdf,.svg,.webp">
+              </label>
+              <label>Quantity
+                <input class="option-qty" type="number" min="1" max="100" value="1">
+              </label>
+              <button class="button button-gold add-to-cart">Add to Cart</button>
+            </div>
+          </article>
+
+          <!-- Canvas -->
+            <article class="shop-card" data-product="canvas" data-name="Custom Canvas Print" data-price="30">
+            <div class="shop-image image-canvas"><span>WALL ART</span></div>
+            <div class="shop-info">
+              <h3>Canvas Print</h3>
+              <p class="shop-description">Turn a favorite photograph or design into wall art.</p>
+              <p class="price">From $30.00</p>
+
+              <label>Canvas size
+                <select class="option-size">
+                  <option value="8x10">8 × 10 in</option>
+                  <option value="11x14" selected>11 × 14 in</option>
+                  <option value="16x20">16 × 20 in (+$50)</option>
+                  <option value="18x24">20 × 28 in (+$85)</option>
+                </select>
+              </label>
+              <label>Finish
+                <select class="option-color">
+                  <option>Gallery wrap</option>
+                  <option>Framed - black (+$10)</option>
+                  <option>Framed - white (+$10)</option>
+                </select>
+              </label>
+              <label>Artwork file
+                <input class="artwork" type="file" accept=".png,.jpg,.jpeg,.pdf,.svg,.webp">
+              </label>
+              <label>Quantity
+                <input class="option-qty" type="number" min="1" max="100" value="1">
+              </label>
+              <button class="button button-gold add-to-cart">Add to Cart</button>
+            </div>
+          </article>
+
+          <!-- Photo prints -->
+            <article class="shop-card" data-product="photo" data-name="Photo Prints" data-price="3">
+            <div class="shop-image image-photo"><span>YOUR MEMORIES</span></div>
+            <div class="shop-info">
+              <h3>Photo Prints</h3>
+              <p class="shop-description">High-quality prints for your favorite memories.</p>
+              <p class="price">From $3.00</p>
+
+              <label>Print size
+                <select class="option-size">
+                  <option value="4x6">4 × 6 in</option>
+                  <option value="5x7">5 × 7 in (+$2)</option>
+                  <option value="8x10">8 × 10 in (+$5)</option>
+                </select>
+              </label>
+              <label>Paper finish
+                <select class="option-color">
+                  <option>Glossy</option>
+                  <option>Matte</option>
+                </select>
+              </label>
+              <label>Photo file
+                <input class="artwork" type="file" accept=".png,.jpg,.jpeg,.webp">
+              </label>
+              <label>Quantity
+                <input class="option-qty" type="number" min="1" max="500" value="1">
+              </label>
+              <button class="button button-gold add-to-cart">Add to Cart</button>
+            </div>
+          </article>
+
+          <article class="shop-card" data-product="banner" data-name="Custom Banner" data-price="30">
+            <div class="shop-image image-banner"><span>BUSINESS PRINTING</span></div>
+            <div class="shop-info">
+              <h3>Custom Banner</h3>
+              <p class="shop-description">Promote your business, event, or special occasion.</p>
+              <p class="price">From $30.00</p>
+
+              <label>Banner size
+                <select class="option-size">
+              <option value="2x4">2 × 4 ft</option>
+              <option value="3x6">3 × 6 ft (+$40)</option>
+              <option value="4x8">4 × 8 ft (+$98)</option>
+              </select>
+              </label>
+            <label>Material
+            <select class="option-color">
+            <option value="standard">Standard vinyl</option>
+            <option value="mesh">Mesh vinyl (+$4 per sq. ft.)</option>
+            </select>
+            </label>
+              <label>Artwork file
+                <input class="artwork" type="file" accept=".png,.jpg,.jpeg,.pdf,.svg">
+              </label>
+              <label>Quantity
+                <input class="option-qty" type="number" min="1" max="100" value="1">
+              </label>
+              <button class="button button-gold add-to-cart">Add to Cart</button>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <aside class="cart-panel" id="cart">
+        <p class="eyebrow">YOUR ORDER</p>
+        <h2>Shopping cart <span id="cartHeadingCount">(0)</span></h2>
+        <div id="cartItems" class="cart-items">
+          <p class="empty-cart">Your cart is empty. Choose a product to get started.</p>
+        </div>
+
+        <div class="cart-totals">
+          <div><span>Subtotal</span><strong id="subtotal">$0.00</strong></div>
+          <div><span>Shipping</span><strong id="shippingCost">Calculated later</strong></div>
+          <div class="total-row"><span>Estimated total</span><strong id="estimatedTotal">$0.00</strong></div>
+        </div>
+
+        <p class="cart-disclaimer">Shipping, taxes, and any custom design fees are not included in these estimates.</p>
+
+        <form id="checkoutForm" class="checkout-form">
+          <h3>Order details</h3>
+          <label for="buyerName">Full name *</label>
+          <input id="buyerName" name="buyerName" autocomplete="name" required>
+
+          <label for="buyerEmail">Email address *</label>
+          <input id="buyerEmail" name="buyerEmail" type="email" autocomplete="email" required>
+
+          <label for="fulfillment">How would you like to receive your order? *</label>
+          <select id="fulfillment" name="fulfillment" required>
+            <option value="pickup">Local pickup — New Orleans</option>
+            <option value="shipping">Ship to my address</option>
+          </select>
+
+          <div id="shippingFields" hidden>
+            <label for="shippingAddress">Street address *</label>
+            <input id="shippingAddress" name="shippingAddress" autocomplete="street-address">
+            <label for="shippingCity">City *</label>
+            <input id="shippingCity" name="shippingCity" autocomplete="address-level2">
+            <label for="shippingState">State *</label>
+            <input id="shippingState" name="shippingState" autocomplete="address-level1">
+            <label for="shippingZip">ZIP code *</label>
+            <input id="shippingZip" name="shippingZip" autocomplete="postal-code">
+          </div>
+
+          <label for="orderNotes">Order notes</label>
+          <textarea id="orderNotes" name="orderNotes" rows="3" placeholder="Special instructions or design details"></textarea>
+
+          <button class="button button-gold checkout-button" type="submit">Continue to Checkout ↗</button>
+          <p id="checkoutStatus" class="checkout-status" role="status" aria-live="polite"></p>
+        </form>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="index.html">
+      <span class="brand-mark">FJF</span>
+      <span class="brand-name">CREATIVE <span>STUDIO</span></span>
+    </a>
+    <p>Capture Your Moments. Print Your Vision.</p>
+    <a href="mailto:printpersonalizedobjects@gmail.com">printpersonalizedobjects@gmail.com</a>
+    <small>© <span id="year"></span> FJF Creative Studio. All rights reserved.</small>
+  </footer>
+</body>
+</html>

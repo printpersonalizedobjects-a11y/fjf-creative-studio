@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Booking Dashboard | FJF Creative Studio</title>
+  <link rel="stylesheet" href="admin-bookings.css">
+</head>
+<body>
+  <header class="admin-header">
+    <a class="brand" href="index.html">FJF <span>Creative Studio</span></a>
+    <p>PHOTOGRAPHY ADMINISTRATION</p>
+  </header>
+
+  
+<main class="admin-container">
+  <section class="welcome">
+    <p class="eyebrow">STUDIO MANAGEMENT</p>
+    <h1>Photography Bookings</h1>
+    <p>Sign in to manage your customer requests.</p>
+  </section>
+
+  <section class="admin-notice" id="loginSection">
+    <h2>Administrator Login</h2>
+
+    <form id="adminLoginForm">
+      <label for="adminEmail">Email Address</label>
+      <input
+        id="adminEmail"
+        name="email"
+        type="email"
+        autocomplete="username"
+        required
+      >
+
+      <label for="adminPassword">Password</label>
+      <input
+        id="adminPassword"
+        name="password"
+        type="password"
+        autocomplete="current-password"
+        required
+      >
+
+      <button type="submit" class="admin-button">
+        Sign In
+      </button>
+
+      <p id="loginMessage" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+
+  <section id="dashboardSection" hidden>
+    <div class="dashboard-toolbar">
+      <h2>Booking Requests</h2>
+      <button id="refreshBookings" class="admin-button">
+        Refresh
+        <button id="testBookingEmail" type="button">Send Test Email</button>
+      </button>
+      <button id="adminLogout" class="admin-button button-secondary">
+        Sign Out
+      </button>
+    </div>
+
+    <p id="dashboardMessage" role="status" aria-live="polite"></p>
+
+    <div class="booking-summary">
+      <article class="summary-card">
+        <span>Pending Requests</span>
+        <strong id="pendingCount">0</strong>
+      </article>
+      <article class="summary-card">
+        <span>Confirmed Sessions</span>
+        <strong id="confirmedCount">0</strong>
+      </article>
+      <article class="summary-card">
+        <span>Completed Sessions</span>
+        <strong id="completedCount">0</strong>
+      </article>
+    </div>
+
+    <div id="bookingList" class="booking-list">
+      <p>Loading booking requests...</p>
+    </div>
+  </section>
+
+  <a class="back-link" href="photography.html">
+    ← Return to Photography Gallery
+  </a>
+</main>
+
+<script type="module" src="admin-bookings.js"></script>
+
+</body>
+</html>
