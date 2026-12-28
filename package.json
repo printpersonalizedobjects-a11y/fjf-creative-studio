@@ -1,4 +1,3 @@
-
 {
   "name": "fjf-creative-studio",
   "version": "1.0.0",
@@ -12,5 +11,8 @@
   "type": "module",
   "devDependencies": {
     "vite": "^6.0.0"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.121.0"
   }
 }
